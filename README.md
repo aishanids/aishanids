@@ -2,7 +2,7 @@
 
 I’m a software engineer with a background in financial services and a growing focus on **AI engineering**. I’m especially interested in how conversational systems decide when to answer a question, call a tool, or hand a conversation to a person.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/aishani-de-sirkar-9222a7170/) · [Explore my repositories](https://github.com/aishanids?tab=repositories)
+[View my portfolio](https://aishanids.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/aishani-de-sirkar-9222a7170/) · [Explore my repositories](https://github.com/aishanids?tab=repositories)
 
 ## Engineering experience
 
