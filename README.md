@@ -4,6 +4,8 @@ I’m a software engineer with a background in financial services and a growing 
 
 [View my portfolio](https://aishanids.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/aishani-de-sirkar-9222a7170/) · [Explore my repositories](https://github.com/aishanids?tab=repositories)
 
+[![Aishani De Sirkar’s portfolio homepage with an introduction to her AI engineering work and a portrait framed by a stone arch](https://github.com/user-attachments/assets/a2e6577c-76c6-4aeb-a4d1-8637a659489b)](https://aishanids.github.io/)
+
 ## Engineering experience
 
 At **JPMorgan Chase**, I spent four years working on customer support through chat and automated phone systems. My work spanned Python, Java, Spring Boot, and AWS. That experience shaped a question I now explore in my AI projects. **Which decisions should a model make, and which should stay in code?**
