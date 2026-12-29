@@ -1,70 +1,29 @@
-# Getting Started with Create React App
+# Hi, I’m Aishani De Sirkar 👋
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+I’m a software engineer with a background in financial services and a growing focus on **AI engineering**. I’m especially interested in how conversational systems decide when to answer a question, call a tool, or hand a conversation to a person.
 
-## Available Scripts
+[Connect on LinkedIn](https://www.linkedin.com/in/aishani-de-sirkar-9222a7170/) · [Explore my repositories](https://github.com/aishanids?tab=repositories)
 
-In the project directory, you can run:
+## Engineering experience
 
-### `yarn start`
+At **JPMorgan Chase**, I spent four years working on customer support through chat and automated phone systems. My work spanned Python, Java, Spring Boot, and AWS. That experience shaped a question I now explore in my AI projects. **Which decisions should a model make, and which should stay in code?**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Earlier, I built an Angular dashboard as a technology intern at **Charles Schwab**. I earned my B.S. in Computer Science at **The University of Texas at Dallas**, where I also served as president of the Association for Computing Machinery student chapter.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Selected projects
 
-### `yarn test`
+### [LLM support ticket classifier](https://github.com/aishanids/llm-support-ticket-classifier)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+I tested six prompts with Llama 2 on 21 support tickets. One ticket showed why a plausible reply still needs a check. The model marked a Wi-Fi issue as minor but assigned a 72-hour response window, even though the rule specified 96 hours. I’d let the model suggest severity and use a lookup table to set the deadline.
 
-### `yarn build`
+*Python · Llama 2 · llama-cpp-python · pandas*
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### [FoodHub order analysis](https://github.com/aishanids/foodhub-data-analysis)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+When did customers wait longer for deliveries? Weekends had more orders, yet weekday deliveries took **5.87 minutes longer** on average. I explored how order volume, cuisine, preparation time, and delivery time varied across the dataset.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+*Python · pandas · Seaborn · Matplotlib*
 
-### `yarn eject`
+## What I’m exploring
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `yarn build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+I’m learning how to build AI agents that use tools and how to evaluate their decisions. My next question is how to test whether an agent recognizes when it needs more information before taking action.
