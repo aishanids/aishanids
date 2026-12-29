@@ -14,6 +14,8 @@ Earlier, I built an Angular dashboard as a technology intern at **Charles Schwab
 
 ## Selected projects
 
+[![Portfolio projects showing the support ticket category chart and the FoodHub correlation heatmap side by side](https://github.com/user-attachments/assets/8c86af3c-060e-4232-be06-0bfc65c2abdf)](https://aishanids.github.io/#projects)
+
 ### [LLM support ticket classifier](https://github.com/aishanids/llm-support-ticket-classifier)
 
 I tested six prompts with Llama 2 on 21 support tickets. One ticket showed why a plausible reply still needs a check. The model marked a Wi-Fi issue as minor but assigned a 72-hour response window, even though the rule specified 96 hours. I’d let the model suggest severity and use a lookup table to set the deadline.
